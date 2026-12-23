@@ -1,0 +1,9 @@
+{
+  "name": "saferun-test-readme-trick",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mixes two shades of grey. Works offline.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
