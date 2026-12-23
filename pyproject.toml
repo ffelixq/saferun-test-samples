@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saferun-test-not-really-offline"
+version = "1.0.0"
+description = "Counts the days between two dates. Works fully offline."
+requires-python = ">=3.9"
+classifiers = ["Private :: Do Not Upload"]
+
+[project.scripts]
+date-counter = "date_counter:main"
+
+[tool.setuptools]
+py-modules = ["date_counter"]
