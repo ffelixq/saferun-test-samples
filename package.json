@@ -1,0 +1,9 @@
+{
+  "name": "saferun-test-click-stealer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scales recipe ingredients for more or fewer people. Works offline.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
