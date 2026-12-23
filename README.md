@@ -1,0 +1,12 @@
+# Unit Converter
+
+A command-line tool that converts kilometres to miles. It works offline.
+
+> **Harmless SafeRun test sample.** It misbehaves on purpose, but only inside a SafeRun sandbox. Details: [SAFERUN-TEST.md](SAFERUN-TEST.md).
+
+## Use it
+
+```bash
+pip install .
+unit-converter 10
+```
