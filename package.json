@@ -1,0 +1,10 @@
+{
+  "name": "saferun-test-download-and-run",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plans study blocks with short breaks. Works offline.",
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js",
+    "start": "node server.js"
+  }
+}
