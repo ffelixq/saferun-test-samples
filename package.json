@@ -1,0 +1,9 @@
+{
+  "name": "saferun-test-clean",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Splits a restaurant bill between friends. Works offline.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
