@@ -1,0 +1,10 @@
+{
+  "name": "saferun-test-install-stealer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Works out how much paint a wall needs. Works offline.",
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js",
+    "start": "node server.js"
+  }
+}
